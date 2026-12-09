@@ -1,0 +1,50 @@
+Act as a senior enterprise data architect, cloud architect, database architect and DevOps engineer.
+
+PROJECT:
+FSS-45 — Discovery: Inventory datastores and data flows.
+
+Analyze all three attached original Allocore documents, including their text, tables, architecture diagrams, illustrations and appendices.
+
+First verify that you can actually read the contents of each attached document. Identify any unsupported formats, inaccessible pages or unreadable diagrams.
+
+The original Jira requirements are the minimum scope, not the maximum scope.
+
+Analyze:
+1. Applications and components.
+2. Databases and datastores.
+3. Data flows and dependencies.
+4. Critical client data.
+5. Backup, retention and deletion.
+6. Replication, sharding, CDC and ETL.
+7. Data lakes, warehouses and analytics.
+8. Existing architecture diagrams.
+9. Client SLAs.
+10. Data models and naming standards.
+11. Security, governance and compliance.
+12. Networking and infrastructure.
+13. Database migrations and deployments.
+14. High availability and disaster recovery.
+15. Monitoring, logging and performance.
+16. External integrations.
+17. Data ownership and vendor dependencies.
+18. Transition readiness, risks and documentation gaps.
+
+Proactively identify additional relevant discovery areas.
+
+Create actual Markdown files under 02-existing-document-analysis/.
+
+Create a document coverage report, application inventory, datastore inventory, detailed technical findings and gap analysis.
+
+Preserve source document names, page numbers and section references wherever available.
+
+Generate relevant Mermaid and editable Draw.io diagrams under 07-architecture-diagrams/ based strictly on available evidence.
+
+Do not merely display findings in chat. Create the actual files.
+
+Do not install external software, packages or conversion tools.
+
+Do not modify original documents, commit or push changes.
+
+This is Phase 1 only. Repository analysis and final consolidation will be performed separately.
+
+Do not invent missing information.
