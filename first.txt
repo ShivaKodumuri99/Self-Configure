@@ -1,50 +1,64 @@
-Act as a senior enterprise data architect, cloud architect, database architect and DevOps engineer.
+Perform the final professional refinement of the FSS-45 short, medium and comprehensive DOCX discovery reports using the Final Evidence Audit and Evidence Verification CSV.
 
-PROJECT:
-FSS-45 — Discovery: Inventory datastores and data flows.
+Revise the reports to read like professionally authored enterprise technical documentation prepared by a senior DevOps engineer and data architect.
 
-Analyze all three attached original Allocore documents, including their text, tables, architecture diagrams, illustrations and appendices.
+Requirements:
+- Apply corrections identified in the evidence audit.
+- Use natural, clear, concise and professional technical language.
+- Remove repetitive statements, generic AI-style explanations, unnecessary headings and excessive bullet points.
+- Remove internal phase numbers, prompt instructions, word-count estimates, conversion notes and document-generation details.
+- Preserve every original Jira question, its answer and additional discovery findings.
+- Replace broken local hyperlinks with meaningful source references, accessible GitHub links or evidence IDs.
+- Improve architecture diagrams, tables, captions, spacing, page breaks and overall readability.
+- Include a professional cover page, clickable table of contents, revision history, headers, footers and page numbers.
+- Ensure each report is independently understandable without accessing my VS Code workspace.
+- Maintain consistent facts across all three reports.
+- Preserve genuine evidence limitations, unresolved findings and outstanding runtime validation.
+- Use Discovery Assessment — Version 1.0 with an accurate review status. Do not claim full validation or approval.
 
-First verify that you can actually read the contents of each attached document. Identify any unsupported formats, inaccessible pages or unreadable diagrams.
+Create polished DOCX files and corresponding Markdown sources in a separate final-reviewed folder.
 
-The original Jira requirements are the minimum scope, not the maximum scope.
+Update the supporting Master Discovery Evidence CSV where audit corrections require it.
 
-Analyze:
-1. Applications and components.
-2. Databases and datastores.
-3. Data flows and dependencies.
-4. Critical client data.
-5. Backup, retention and deletion.
-6. Replication, sharding, CDC and ETL.
-7. Data lakes, warehouses and analytics.
-8. Existing architecture diagrams.
-9. Client SLAs.
-10. Data models and naming standards.
-11. Security, governance and compliance.
-12. Networking and infrastructure.
-13. Database migrations and deployments.
-14. High availability and disaster recovery.
-15. Monitoring, logging and performance.
-16. External integrations.
-17. Data ownership and vendor dependencies.
-18. Transition readiness, risks and documentation gaps.
+Preserve original documents and audit evidence. Do not invent information, repeat repository analysis, install software or modify source repositories.
 
-Proactively identify additional relevant discovery areas.
+Perform a final content, formatting, hyperlink and evidence consistency check.
 
-Create actual Markdown files under 02-existing-document-analysis/.
+##########################################################################################################
 
-Create a document coverage report, application inventory, datastore inventory, detailed technical findings and gap analysis.
+Create a personal technical understanding and meeting preparation guide for me using the FSS-45 discovery reports, original Jira requirements, architecture diagrams, consolidated findings and final evidence audit.
 
-Preserve source document names, page numbers and section references wherever available.
+Assume I am a DevOps engineer who is new to these applications and has not yet read the discovery documents.
 
-Generate relevant Mermaid and editable Draw.io diagrams under 07-architecture-diagrams/ based strictly on available evidence.
+Explain the following in simple, natural and beginner-friendly language:
 
-Do not merely display findings in chat. Create the actual files.
+1. Project overview — what the applications do, their business purpose and why this discovery was required.
+2. Major applications and components — their responsibilities, relationships and dependencies.
+3. Databases and data services — what each technology does, why it is used, which applications use it and how they connect.
+4. End-to-end data flows — explain the major architecture diagrams step by step using actual project examples.
+5. All original Jira questions — provide easy-to-understand answers, natural spoken answers and technical follow-up explanations.
+6. Additional discoveries beyond Jira — what we found and why it matters.
+7. Security, backups, replication, CDC, ETL, migrations, monitoring and operational dependencies.
+8. Major findings, risks, unresolved questions and vendor dependencies.
+9. What is confirmed from source code, what is documented and what still requires validation.
+10. Likely meeting questions from managers, architects, DevOps engineers, database teams and vendors, with natural conversational answers.
+11. How to explain the assignment in 30 seconds, 2 minutes and 5 minutes.
+12. A glossary of project-specific abbreviations and technologies.
+13. Recommended reading order with specific sections and filenames.
+14. A one-page meeting cheat sheet containing key facts, technologies, findings, statistics and talking points.
+15. Practice questions to test my understanding, with answers provided separately.
 
-Do not install external software, packages or conversion tools.
+Use actual project findings rather than generic textbook content. Explain technical terms when first introduced. Do not invent information or present unverified findings as confirmed.
 
-Do not modify original documents, commit or push changes.
+Keep the main guide concise, approximately 6–10 pages where practical.
 
-This is Phase 1 only. Repository analysis and final consolidation will be performed separately.
+Create the following actual files under a separate personal-learning folder:
 
-Do not invent missing information.
+- FSS-45-Personal-Understanding-Guide.docx
+- FSS-45-Meeting-Cheat-Sheet.docx
+- Corresponding Markdown source files.
+
+Include clickable contents, readable graphical architecture diagrams and practical examples.
+
+Do not modify official deliverables, repeat repository analysis or install additional software.
+
