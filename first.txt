@@ -1,150 +1,83 @@
-PROMPT#1
-Use #githubRepo: Yes
-Perform supplemental discovery for FSS-45 using all repositories previously excluded because their names begin with ocio-github-actions.
+- Use #githubRepo: No.
+- Mode: Agent / Interactive.
+- Permissions: Manual.
+- Repository reanalysis: Not required.
 
-Review the original Jira requirements, excluded repository inventory and existing consolidated findings.
+Perform a final corrective revision of the short, medium and comprehensive Version 1.1 discovery DOCX reports and corresponding Markdown sources.
 
-Screen these repositories for database provisioning, migrations, backups, restoration, data processing, ETL, CDC, secrets management, security, deployment automation and other relevant data-related functionality.
+I manually reviewed the Word documents and identified the following issues.
 
-Inspect actual action definitions, reusable workflows, referenced scripts and consuming application workflows using authorized remote GitHub tools.
+1. Cover page and branding
+- Use Enterprise Data Discovery Assessment as the main title.
+- Use Datastores, Data Architecture and Workflows as the subtitle.
+- Remove FSS-45 from visible titles, headers and footers unless necessary for traceability.
+- Remove Short, Medium and Comprehensive Discovery Report labels from document contents. Keep them in filenames.
+- Remove assessment date from the cover page.
+- Retain the version number.
+- Move meaningful evidence and validation limitations into the methodology or limitations section.
 
-Distinguish reusable capabilities from confirmed application usage. Identify actual callers and referenced action versions wherever available.
+2. Table of contents
+- Replace the empty TOC and placeholder instructions with a fully populated, clickable table of contents.
+- Use proper Word Heading 1, Heading 2 and Heading 3 styles.
+- Create explicit internal bookmarks and hyperlinks so navigation works even before Word fields are refreshed.
+- Do not invent page numbers.
+- Remove instructions telling readers to update fields or use the navigation pane.
 
-For every relevant finding, provide repository name, commit SHA, source file, line reference, GitHub permalink, purpose, consuming application and evidence status.
+3. Architecture diagrams
+- Investigate why embedded diagrams appear as solid black rectangles in Word.
+- Correct the source rendering and image embedding.
+- Use opaque white backgrounds, readable dark text, clear boxes, directional arrows and appropriate spacing.
+- Embed actual rendered PNG images, preserving aspect ratios.
+- Verify that diagrams contain visible content rather than blank or solid-color images.
+- Remove unnecessary diagrams that do not add technical value.
+- Do not invent architectural relationships.
 
-Create actual Markdown findings and a coverage CSV under 03-repository-analysis/supplemental-actions-discovery/.
+4. Original and additional discovery questions
+- Preserve all 10 original Jira questions and provide direct, complete answers.
+- Replace identifier-only headings such as Q-ADD-01 and Q-ADD-02 with meaningful full questions.
+- For every additional question, include a direct answer, actual discovery findings, supporting evidence, implications and outstanding validation where applicable.
+- Clearly distinguish confirmed findings from unanswered questions.
+- If the answer is unknown, explain what was investigated, what evidence exists and what information is still required.
+- Move standalone follow-up actions into the validation section rather than presenting them as completed discovery findings.
+- Include relevant supplemental GitHub Actions discoveries.
 
-Account for every previously excluded repository as Relevant, No Relevant Evidence Found, Partially Reviewed or Inaccessible.
+5. Professional formatting
+- Use consistent headings, fonts, colors, spacing, margins and page numbering.
+- Avoid oversized tables, excessive bullet points, unnecessary blank pages and repetitive language.
+- Replace internal phase references and broken local hyperlinks with meaningful source references.
+- Preserve technical accuracy, evidence IDs and accessible GitHub links.
 
-Proactively identify additional findings useful to FSS-45.
+Apply these corrections to the three report lengths while maintaining consistent facts and appropriate detail.
 
-Preserve existing documentation. Do not update final reports yet. Use targeted searches to conserve credits.
+Use existing validated findings, original source documents and evidence audits only. Do not repeat repository analysis, invent information or install software.
 
-No cloning, SSH, external software, source modifications, workflow execution, commits or pushes.
+Preserve the existing reports. Save corrected DOCX files and Markdown sources in final-polished-v1.2.
 
-***********************
+Generate the medium report first and stop for my visual approval before applying the same formatting to the short and comprehensive reports.
 
-PROMPT#2
+****************************
 
-Use #githubRepo: Yes
-Extend the existing FSS-45 Final Evidence Audit to include the supplemental GitHub Actions discovery.
+Apply the approved Version 1.2 medium report formatting, navigation, diagram rendering and question-and-answer structure to the short and comprehensive reports.
 
-Verify new findings directly against actual GitHub source files, cited commits, consuming workflows and original source documents.
+Maintain the appropriate level of detail for each report. Preserve all evidence-supported findings, original Jira answers, additional discovery answers and outstanding validation requirements.
 
-Also review critical existing findings that were not independently checked in the previous audit.
+Ensure consistent content and formatting across all three versions. Preserve the original files and generate actual DOCX and corresponding Markdown deliverables.
 
-Verify:
-- Database inventory and application mappings.
-- Database connections and data flows.
-- Migrations and deployment automation.
-- Backup, retention, replication, CDC and ETL.
-- Security, integrations and architectural relationships.
-- Repository coverage statistics.
-- Jira requirement traceability.
-- Source references, commit SHAs and evidence IDs.
+Do not repeat repository analysis or install software.
 
-Identify incorrect, unsupported, conflicting, outdated or exaggerated claims.
+***********************************
 
-Distinguish confirmed source-code evidence, vendor documentation, inferred findings, inaccessible evidence and unverified runtime configurations.
+Apply all corrections and formatting improvements from the approved Version 1.2 medium discovery report to the short and comprehensive reports.
 
-Create a supplemental evidence audit and verification CSV, including exact evidence references and required corrections.
+- Use the same professional cover page, headings, fonts, colors and layout.
+- Remove FSS-45 branding, assessment date and report-length labels from the visible document content.
+- Include a populated, clickable table of contents.
+- Ensure architecture diagrams are visible, readable and properly embedded.
+- Include complete questions and answers for all 10 original Jira requirements and additional discoveries.
+- Maintain appropriate detail for each report: concise for the short report and technically detailed for the comprehensive report.
+- Preserve supplemental GitHub Actions findings, source references, evidence and outstanding validation requirements.
+- Ensure facts and statistics are consistent across all three reports.
 
-Do not mark findings as verified merely because they appear in previous Copilot-generated reports. Explicitly identify findings that were not checked.
+Generate actual DOCX files and corresponding Markdown sources in the final-polished-v1.2 folder.
 
-Preserve existing audit evidence. Use targeted verification rather than repeating the entire repository analysis. Do not execute workflows or AWS commands.
-
-*****************************
-
-PROMPT#3
-
-Update the existing short, medium and comprehensive FSS-45 reports under 10-final-deliverables/12-final-reviewed/ using the supplemental GitHub Actions findings and updated evidence audit.
-
-Incorporate only relevant, evidence-supported discoveries into the appropriate original Jira answers and additional discovery sections.
-
-Produce professionally authored enterprise technical documentation with:
-
-- Clear, natural and concise technical language.
-- Direct answers to every original Jira question.
-- Additional discovery findings and recommendations.
-- Consistent facts, statistics and evidence across all three versions.
-- Professional cover pages, clickable contents, numbered headings, headers, footers and page numbers.
-- Readable tables, embedded graphical diagrams, figure captions and source references.
-- Meaningful GitHub permalinks and portable evidence references instead of broken local workspace hyperlinks.
-
-Remove repetitive content, generic AI-style explanations, internal phase references, prompt instructions, conversion notes and unnecessary preparation details.
-
-Update the master evidence CSV, repository coverage and validation tracker. Distinguish supplemental screening from detailed repository analysis without double-counting repositories.
-
-Apply all evidence audit corrections.
-
-Create Version 1.1 DOCX files and corresponding Markdown sources in a new final-reviewed-v1.1 folder. Preserve Version 1.0.
-
-Use Discovery Assessment — Version 1.1 with an accurate review status. Preserve unresolved validation and access limitations.
-
-Do not claim complete validation or formal approval. Do not repeat repository analysis, install software or use external conversion tools.
-*************************************
-
-PROMPT#4
-
-Personal Understanding
-
-Create a personal learning and meeting preparation package using the latest FSS-45 reports, supplemental GitHub Actions findings, Jira requirements, architecture diagrams and evidence audits.
-
-Assume I am a senior DevOps engineer who is new to these applications and has not yet read the detailed documentation.
-
-Explain in simple, beginner-friendly language:
-
-1. Business purpose of the applications and their major components.
-2. Databases, AWS services and why each technology is used.
-3. End-to-end application data flows and integrations.
-4. Architecture diagrams explained step by step.
-5. Database connectivity, schemas, migrations and background processing.
-6. GitHub Actions, Terraform, Terragrunt, Helm, EKS and Argo CD relationships.
-7. Backup, retention, replication, CDC, ETL, security and disaster recovery.
-8. Every original Jira question with a simple spoken answer and deeper technical explanation.
-9. Additional discoveries and their business or operational importance.
-10. Major risks, dependencies, ownership and outstanding validation.
-11. What is confirmed and what remains unknown.
-12. Common manager, architect, DBA, DevOps and vendor questions with natural conversational answers.
-13. How to explain the entire assignment in 30 seconds, 2 minutes and 5 minutes.
-14. Glossary and recommended reading order.
-
-Create actual DOCX files under a separate personal-learning folder:
-
-- FSS-45-Personal-Understanding-Guide.docx — approximately 8–12 pages.
-- FSS-45-Meeting-Cheat-Sheet.docx — approximately 2 pages.
-- FSS-45-Technical-Questions-and-Answers.docx — 30–40 relevant questions and answers.
-
-Use actual project examples rather than generic textbook explanations. Explain technical terms when introduced.
-
-Include readable graphical diagrams, clickable contents and source references for important findings.
-
-Do not invent information, overstate evidence, repeat repository analysis or modify official deliverables.
-
-************************************
-PROMPT#5
-
-QA:
-Perform a final quality assurance review of the FSS-45 Version 1.1 official reports, supporting CSV files and personal learning documents.
-
-Verify completeness against the exact original Jira requirements and additional management-requested discovery areas.
-
-Check:
-- Consistency of findings and repository statistics.
-- Application and datastore mappings.
-- Supplemental GitHub Actions findings.
-- Evidence references and validation status.
-- CSV column integrity, finding IDs and validation IDs.
-- Clickable contents and accessible hyperlinks.
-- Word document integrity and embedded diagram images.
-- Tables, headings, captions, readability and professional language.
-- Removal of internal AI generation instructions and broken local links.
-- Absence of passwords, tokens and sensitive client records.
-
-Identify any remaining issues and produce a concise final quality assurance report with Pass, Fail or Manual Review Required status.
-
-Only correct minor presentation and consistency issues in the revised copies. Do not alter technical facts without evidence.
-
-Do not claim that visual Word rendering was validated if it was not actually inspected. Preserve existing originals and outstanding validation requirements.
-
-No additional repository analysis or software installation.
+Preserve previous versions. Do not repeat repository analysis, invent findings or install software.
