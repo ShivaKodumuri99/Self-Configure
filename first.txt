@@ -1,107 +1,23 @@
-Perform a targeted corrective refinement of FSS-45-Medium-Discovery-Report-Final-Professional-v1.3.docx and its corresponding Markdown file.
+Perform a final targeted refinement of the Medium Discovery Report v1.4.
 
-The current document has formatting and architectural diagram issues. Strictly follow ALL the instructions below. Do not disregard any requirements.
+The existing content, structure, professional writing and redesigned diagrams are acceptable. Do not rewrite the entire report or repeat repository discovery.
 
-**1. Table of Contents**
-- Fix the currently empty table of contents.
-- Use a native Microsoft Word Table of Contents field with actual heading styles, clickable navigation, dotted leaders and right-aligned page numbers.
-- Include main sections and relevant subsections in the correct hierarchical order.
-- Do not create a flat list of manually inserted hyperlinks.
-- Do not invent page numbers.
-- If the environment cannot populate Word TOC fields, configure them correctly and explicitly tell me the manual Word step required.
+Strictly apply these minor corrections:
 
-**2. Heading numbering**
-- Eliminate duplicated section numbering such as 2.1 2.1, 2.2 2.2 and 3.3 3.3.
-- Use only one numbering mechanism: Word multilevel numbering linked to Heading 1, Heading 2 and Heading 3.
-- Remove manually embedded numbers from automatically numbered headings.
-- Ensure sequential numbering throughout the document.
+1. Restart the numbered recommendations in Section 8 at 1 instead of 5.
+2. Add a compact repository coverage summary in the Executive Summary or Scope section, distinguishing the 201 detailed discovery repositories and 125 supplemental GitHub Actions repositories, with their respective review-status breakdowns.
+3. Group recommendations by proposed priority: High, Medium and Follow-up.
+4. Verify technical consistency of Aurora backup and PITR statements, Redshift retention defaults, DMS settings, datastore classification and database migration versus Redshift SQL deployment paths against existing findings.
+5. Ensure the original datastore list is represented clearly so that the original discovery questions can be understood without opening the Jira ticket.
+6. Preserve both redesigned diagrams, correcting only substantiated technical inaccuracies.
+7. Preserve native Word TOC fields, heading hierarchy, clickable navigation, dotted leaders and page numbers.
+8. Maintain consistent table headers, page numbering, diagram captions and professional formatting.
+9. Remove only unnecessary repetitive wording while preserving important limitations.
 
-**3. Enterprise Data Architecture diagram**
-- Review every component, relationship and arrow direction against existing source findings.
-- Specifically verify Aurora PostgreSQL, DMS, Redshift, fraud services, SNS, SQS, Lambda, MuleSoft, Oracle/ELIPS, Dynamics 365, Snowflake/UCP and S3.
-- Include other relevant datastores where supported and appropriate.
-- Remove unsupported connections.
-- Distinguish documented relationships from source-configured relationships using a clear legend.
-- Do not present inferred relationships as confirmed operational data flows.
+Do not add unsupported claims, unnecessary audit references or evidence hyperlinks. Preserve supporting evidence separately.
 
-**4. Deployment and Delivery Automation diagram**
-- Completely redesign the second diagram.
-- Use modern, readable fonts, consistent shapes, professional colors and a solid white background.
-- Separate the following into clearly labelled workflow lanes:
-  - Application CI/CD and artifact creation.
-  - Kubernetes/EKS and GitOps deployment.
-  - ECS deployment, where supported.
-  - Terraform/Terragrunt infrastructure provisioning.
-  - Database schema migrations and SQL deployment.
-- Do not incorrectly connect Argo CD to ECS or imply a universal deployment pipeline.
-- Include GitHub Actions, ECR, Helm, Argo CD, Kargo and other components only in their appropriate evidence-supported context.
-- Use separate diagrams if combining these workflows makes the visual confusing.
+Do not rescan repositories, install software or regenerate the entire discovery package.
 
-**5. Diagram quality**
-- Embed high-resolution, Word-compatible images with readable text and arrows.
-- Avoid black backgrounds, pixelated fonts, overlapping connectors, clipped content and excessive empty space.
-- Maintain correct aspect ratios and include professional captions.
-- Preserve editable diagram source files separately where possible.
+Save as FSS-45-Medium-Discovery-Report-Final-Professional-v1.5.docx and update the corresponding Markdown file. Preserve v1.4.
 
-**6. Content and professional writing**
-- Preserve the substantive findings and answers from v1.3.
-- Answer all 10 original discovery questions and relevant additional discovery questions directly.
-- Avoid repetitive headings such as Direct Answer, Evidence and Limitations, Finding, Implication and Outstanding Validation.
-- Use natural explanatory paragraphs, bullet points and tables where useful.
-- Consolidate outstanding confirmations into one concise section near the end.
-- Preserve material uncertainties without repeatedly emphasizing validation.
-- Remove unnecessary internal audit IDs, batch references and evidence hyperlinks from the reader-facing report. Retain the supporting records separately.
-- Retain relevant supplemental OCIO GitHub Actions findings.
-
-**7. Document presentation**
-- Retain the title Enterprise Data Discovery Assessment.
-- Retain the subtitle Datastores, Data Architecture and Workflows.
-- Do not display FSS-45, Medium Report or assessment date inside the document.
-- Correct footer spacing to display Page 3 instead of Page3.
-- Use consistent heading styles, fonts, margins, spacing, captions and professional tables.
-- Avoid unnecessary blank pages and heading separation from their content.
-- Generate a modern Microsoft Word DOCX.
-- Target 15–20 meaningful pages without artificial padding.
-
-**8. Accuracy and execution constraints**
-- Use existing reviewed findings, source documents, evidence registers and supplemental discovery results.
-- Do not repeat the full repository analysis.
-- Perform only targeted checks necessary to resolve architectural discrepancies.
-- Do not invent technical information or claim runtime verification.
-- Do not install software or use external conversion tools.
-- Preserve all previous versions.
-
-Save the corrected report as FSS-45-Medium-Discovery-Report-Final-Professional-v1.4.docx with its corresponding Markdown file.
-
-Before finishing, review every requirement individually and report PASS, FAIL or MANUAL REVIEW REQUIRED. Do not claim that visual rendering, pagination or hyperlink navigation was verified unless it was actually tested.
-
-Update only the Medium report at this stage.
-
-**********************
-
-Use the corrected Medium v1.4 professional report as the master content and formatting standard.
-
-Apply ALL previously specified corrections and presentation requirements to the Short and Comprehensive discovery reports.
-
-Generate:
-
-1. FSS-45-Short-Discovery-Report-Final-Professional-v1.4.docx — approximately 6–7 pages.
-2. FSS-45-Comprehensive-Discovery-Report-Final-Professional-v1.4.docx — approximately 30+ pages, justified by available substantive findings.
-
-The Short report should be concise, management-friendly and cover all original discovery questions with summarized additional findings.
-
-The Comprehensive report should provide detailed technical explanations, datastore inventories, application-to-database mappings, data workflows, integrations, database lifecycle, security, backup, recovery, deployment automation, recommendations and relevant additional discoveries.
-
-Both reports must:
-- Follow the corrected Medium report's professional style.
-- Include native, hierarchical Word TOC fields with dotted leaders, page numbers and clickable navigation.
-- Eliminate duplicated heading numbering.
-- Reuse the corrected architecture diagrams where appropriate.
-- Avoid unnecessary evidence references, audit IDs and repetitive validation subtitles.
-- Preserve factual consistency, technical qualifications and repository coverage statistics.
-- Contain no unsupported technical claims or artificial content padding.
-- Preserve previous versions and generate corresponding Markdown files.
-
-Do not rescan repositories or install software.
-
-Complete a final quality checklist against every instruction and explicitly disclose anything that requires manual verification.
+Report only the changes made and any remaining manual Word checks.
