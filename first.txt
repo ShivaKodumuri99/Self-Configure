@@ -1,23 +1,36 @@
-Perform a final targeted refinement of the Medium Discovery Report v1.4.
+Use the finalized Medium Discovery Report v1.5 as the content, architecture and formatting baseline.
 
-The existing content, structure, professional writing and redesigned diagrams are acceptable. Do not rewrite the entire report or repeat repository discovery.
+Generate the following:
 
-Strictly apply these minor corrections:
+1. Short Discovery Report v1.5 — approximately 6–7 printed pages, management-friendly.
+2. Comprehensive Discovery Report v1.5 — approximately 30–40 printed pages, where justified by available technical findings.
 
-1. Restart the numbered recommendations in Section 8 at 1 instead of 5.
-2. Add a compact repository coverage summary in the Executive Summary or Scope section, distinguishing the 201 detailed discovery repositories and 125 supplemental GitHub Actions repositories, with their respective review-status breakdowns.
-3. Group recommendations by proposed priority: High, Medium and Follow-up.
-4. Verify technical consistency of Aurora backup and PITR statements, Redshift retention defaults, DMS settings, datastore classification and database migration versus Redshift SQL deployment paths against existing findings.
-5. Ensure the original datastore list is represented clearly so that the original discovery questions can be understood without opening the Jira ticket.
-6. Preserve both redesigned diagrams, correcting only substantiated technical inaccuracies.
-7. Preserve native Word TOC fields, heading hierarchy, clickable navigation, dotted leaders and page numbers.
-8. Maintain consistent table headers, page numbering, diagram captions and professional formatting.
-9. Remove only unnecessary repetitive wording while preserving important limitations.
+Generate both DOCX and corresponding Markdown files.
 
-Do not add unsupported claims, unnecessary audit references or evidence hyperlinks. Preserve supporting evidence separately.
+Preserve all 10 original Jira questions and answers, relevant additional discoveries, repository coverage statistics, datastore classifications, corrected architecture diagrams, supplemental GitHub Actions findings, prioritized recommendations and material technical limitations.
 
-Do not rescan repositories, install software or regenerate the entire discovery package.
+The Short report should summarize the findings clearly for management.
 
-Save as FSS-45-Medium-Discovery-Report-Final-Professional-v1.5.docx and update the corresponding Markdown file. Preserve v1.4.
+The Comprehensive report should expand the technical detail using the existing repository findings, application-to-database mappings, inventories, architecture documentation and supporting discovery records.
 
-Report only the changes made and any remaining manual Word checks.
+Strictly follow the Medium v1.5 formatting standards, including native clickable Word TOC, dotted leaders, page numbers, correct heading numbering, readable diagrams and professional tables.
+
+Do not introduce unsupported claims, unnecessary evidence links, repetitive validation subtitles or artificial page padding.
+
+Do not rescan repositories, install software, modify the Medium v1.5 report or overwrite previous versions.
+
+Perform a final consistency review across all three reports and identify any manual Word checks.
+
+****************
+
+Personal
+
+Update the existing Personal Understanding Guide, Meeting Cheat Sheet and Technical Questions and Answers documents using the finalized v1.5 discovery reports.
+
+Explain the discovered architecture, databases, data flows, integrations, backup, replication, database migrations and GitHub Actions automation in simple language.
+
+Include likely questions from managers, architects, database administrators and DevOps engineers, with natural, technically accurate answers suitable for meetings.
+
+Include a two-minute discovery presentation, key repository statistics, principal findings, recommendations and clear explanations of what was discovered versus what still requires confirmation.
+
+Keep these documents for personal learning and meeting preparation only. Do not modify the official reports or rescan repositories.
