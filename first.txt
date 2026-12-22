@@ -1,83 +1,199 @@
-- Use #githubRepo: No.
-- Mode: Agent / Interactive.
-- Permissions: Manual.
-- Repository reanalysis: Not required.
+PROMPT#1
 
-Perform a final corrective revision of the short, medium and comprehensive Version 1.1 discovery DOCX reports and corresponding Markdown sources.
+Redesign and professionally restructure the existing FSS-45 short, medium and comprehensive discovery reports.
 
-I manually reviewed the Word documents and identified the following issues.
+Use the latest Version 1.2 reports, consolidated technical findings, original Jira requirements, supplemental GitHub Actions discovery, evidence audits and supporting inventories.
 
-1. Cover page and branding
-- Use Enterprise Data Discovery Assessment as the main title.
-- Use Datastores, Data Architecture and Workflows as the subtitle.
-- Remove FSS-45 from visible titles, headers and footers unless necessary for traceability.
-- Remove Short, Medium and Comprehensive Discovery Report labels from document contents. Keep them in filenames.
-- Remove assessment date from the cover page.
-- Retain the version number.
-- Move meaningful evidence and validation limitations into the methodology or limitations section.
+The current documents read too much like internal audit worksheets. I want standalone, professionally authored enterprise technical discovery reports that clearly explain what was discovered.
 
-2. Table of contents
-- Replace the empty TOC and placeholder instructions with a fully populated, clickable table of contents.
-- Use proper Word Heading 1, Heading 2 and Heading 3 styles.
-- Create explicit internal bookmarks and hyperlinks so navigation works even before Word fields are refreshed.
-- Do not invent page numbers.
-- Remove instructions telling readers to update fields or use the navigation pane.
+The following instructions supersede all previous document presentation instructions.
 
-3. Architecture diagrams
-- Investigate why embedded diagrams appear as solid black rectangles in Word.
-- Correct the source rendering and image embedding.
-- Use opaque white backgrounds, readable dark text, clear boxes, directional arrows and appropriate spacing.
-- Embed actual rendered PNG images, preserving aspect ratios.
-- Verify that diagrams contain visible content rather than blank or solid-color images.
-- Remove unnecessary diagrams that do not add technical value.
-- Do not invent architectural relationships.
+1. DOCUMENT LENGTH AND PURPOSE
 
-4. Original and additional discovery questions
-- Preserve all 10 original Jira questions and provide direct, complete answers.
-- Replace identifier-only headings such as Q-ADD-01 and Q-ADD-02 with meaningful full questions.
-- For every additional question, include a direct answer, actual discovery findings, supporting evidence, implications and outstanding validation where applicable.
-- Clearly distinguish confirmed findings from unanswered questions.
-- If the answer is unknown, explain what was investigated, what evidence exists and what information is still required.
-- Move standalone follow-up actions into the validation section rather than presenting them as completed discovery findings.
-- Include relevant supplemental GitHub Actions discoveries.
+- Short report: approximately 6–7 pages, suitable for management.
+- Medium report: approximately 15–20 pages, suitable as the primary Jira deliverable.
+- Comprehensive report: 30 or more pages, suitable for technical architects, DevOps engineers, database teams and future knowledge transfer.
 
-5. Professional formatting
-- Use consistent headings, fonts, colors, spacing, margins and page numbering.
-- Avoid oversized tables, excessive bullet points, unnecessary blank pages and repetitive language.
-- Replace internal phase references and broken local hyperlinks with meaningful source references.
-- Preserve technical accuracy, evidence IDs and accessible GitHub links.
+Expand using meaningful existing technical findings, application-specific explanations, tables and diagrams. Do not add filler, generic textbook explanations or artificial page breaks to meet page counts.
 
-Apply these corrections to the three report lengths while maintaining consistent facts and appropriate detail.
+2. COVER PAGE AND DOCUMENT STRUCTURE
 
-Use existing validated findings, original source documents and evidence audits only. Do not repeat repository analysis, invent information or install software.
+Use:
+Title: Enterprise Data Discovery Assessment
+Subtitle: Datastores, Data Architecture and Workflows
+Version: 1.3
 
-Preserve the existing reports. Save corrected DOCX files and Markdown sources in final-polished-v1.2.
+Remove FSS-45 branding, assessment date and Short/Medium/Comprehensive labels from visible document contents. Keep the existing naming convention in filenames.
 
-Generate the medium report first and stop for my visual approval before applying the same formatting to the short and comprehensive reports.
+Organize the reports into:
+- Executive Summary
+- Scope and Approach
+- Enterprise Data Architecture
+- Original Discovery Questions and Answers
+- Additional Discovery Questions and Answers
+- Database Deployment and GitHub Actions Automation
+- Key Observations and Risks
+- Recommendations and Next Steps
+- Outstanding Clarifications
+- Conclusion
 
-****************************
+Include a glossary where useful.
 
-Apply the approved Version 1.2 medium report formatting, navigation, diagram rendering and question-and-answer structure to the short and comprehensive reports.
+3. TABLE OF CONTENTS
 
-Maintain the appropriate level of detail for each report. Preserve all evidence-supported findings, original Jira answers, additional discovery answers and outstanding validation requirements.
+Create a professional Word table of contents with:
+- Numbered sections and indented subsections.
+- Dotted leaders.
+- Right-aligned accurate page numbers.
+- Clickable navigation to every listed heading.
+- Correct document order and heading hierarchy.
 
-Ensure consistent content and formatting across all three versions. Preserve the original files and generate actual DOCX and corresponding Markdown deliverables.
+Use native Word heading styles and a proper hyperlink-enabled TOC field. Do not create a flat list of links or an empty placeholder.
 
-Do not repeat repository analysis or install software.
+Never fabricate page numbers. If Word must refresh the field after opening, report this separately as a manual action, not as an instruction inside the report.
 
-***********************************
+4. REWRITE ALL QUESTIONS AND ANSWERS
 
-Apply all corrections and formatting improvements from the approved Version 1.2 medium discovery report to the short and comprehensive reports.
+Preserve all 10 original Jira questions using their exact original wording.
 
-- Use the same professional cover page, headings, fonts, colors and layout.
-- Remove FSS-45 branding, assessment date and report-length labels from the visible document content.
-- Include a populated, clickable table of contents.
-- Ensure architecture diagrams are visible, readable and properly embedded.
-- Include complete questions and answers for all 10 original Jira requirements and additional discoveries.
-- Maintain appropriate detail for each report: concise for the short report and technically detailed for the comprehensive report.
-- Preserve supplemental GitHub Actions findings, source references, evidence and outstanding validation requirements.
-- Ensure facts and statistics are consistent across all three reports.
+Write the answer directly below each question in natural, professional technical language.
 
-Generate actual DOCX files and corresponding Markdown sources in the final-polished-v1.2 folder.
+Do not repeatedly use subtitles such as:
+- Direct Answer
+- Evidence and Limitations
+- Finding
+- Implication
+- Outstanding Validation
+- Supporting Evidence
 
-Preserve previous versions. Do not repeat repository analysis, invent findings or install software.
+Use meaningful paragraphs, application-specific examples, tables, configurations and diagrams instead.
+
+Explain what was discovered, how the components work together and why the findings matter.
+
+Include important uncertainties naturally within the relevant paragraph. Consolidate follow-up actions into the final Outstanding Clarifications section.
+
+5. ADDITIONAL DISCOVERY
+
+Prioritize useful technical discoveries beyond the original Jira requirements, including:
+
+- Application-to-database dependencies.
+- Database connectivity and connection pooling.
+- GitHub Actions database-related automation.
+- Database migrations and deployment workflows.
+- Terraform, Terragrunt, Helm, Kubernetes and Argo CD dependencies.
+- External integrations and data lineage.
+- Data security, encryption and access management.
+- Monitoring, backups, recovery and operational readiness.
+- Environment-specific configurations and vendor dependencies.
+
+Provide complete questions and substantive answers.
+
+Do not create additional discovery questions merely to repeat that information is unavailable. Move unanswered ownership, contractual, runtime and operational questions into a consolidated clarification section.
+
+6. EVIDENCE PRESENTATION
+
+Keep the official Word reports clean and independently understandable.
+
+Remove reader-facing references to internal batches B1–B5, AUD identifiers, internal phase numbers, audit worksheets, intermediate filenames and local workspace paths.
+
+Remove unnecessary evidence hyperlinks and the lengthy Evidence References section, particularly links to files that are not included in the submission package.
+
+Retain the original evidence, GitHub permalinks, commit references, verification records and finding mappings in the existing supporting CSV files and audit documents for review when requested.
+
+Do not delete or modify original supporting evidence.
+
+Include a concise description of the sources and discovery methodology. Preserve important technical qualifications and distinguish documented configuration from actual runtime verification.
+
+7. DIAGRAMS AND TABLES
+
+Replace the Architecture Evidence heading with Enterprise Data Architecture.
+
+Include actual graphical diagrams showing relevant application components, databases, integrations, data movement and deployment automation.
+
+Use readable boxes, directional arrows, meaningful connection labels, opaque white backgrounds and consistent colors.
+
+Embed actual rendered images in Word. Do not include raw Mermaid code, blank image placeholders or black rectangles.
+
+Keep tables readable, appropriately sized and within page margins. Avoid overly wide tables.
+
+8. PROFESSIONAL WRITING AND PRESENTATION
+
+Use natural language appropriate for a senior DevOps engineer preparing an enterprise discovery assessment.
+
+Avoid robotic repetition, excessive bold text, audit terminology, unnecessary disclaimers and internal AI-generation instructions.
+
+Use consistent dark-blue headings, readable body text, proper paragraph spacing, page numbers, headers and footers.
+
+Replace Evidence-Supported Recommendations with Recommendations and Next Steps.
+
+Consolidate recurring risks, unanswered questions and follow-up actions.
+
+Remove revision history entries describing internal formatting corrections or AI document generation.
+
+Do not misrepresent unverified configurations as deployed or operational.
+
+9. OUTPUT
+
+Generate actual DOCX files and corresponding Markdown sources in a new final-professional-v1.3 folder.
+
+Create the medium report first and stop for my visual approval.
+
+Preserve all existing versions, supporting CSV files, evidence records and personal learning documents.
+
+Do not repeat repository analysis, install software, use Pandoc, execute AWS commands or modify source repositories.
+
+MANDATORY EXECUTION AND ACCEPTANCE CRITERIA
+
+Follow every instruction in the preceding prompt exactly. These requirements are mandatory, not optional suggestions.
+
+Before generating the document, prepare an internal checklist covering all content, formatting, navigation, diagram and presentation requirements.
+
+After generating the medium DOCX, verify that:
+
+- The document has no unnecessary FSS-45 branding, assessment date or report-length labels.
+- The TOC has the correct hierarchy, dotted leaders, page numbers and functional internal links, or any required Word field refresh is explicitly reported.
+- Every original Jira question is preserved and answered.
+- Additional discovery questions contain meaningful technical answers.
+- Repetitive Direct Answer, Evidence and Limitations, Finding, Implication and Outstanding Validation headings are removed.
+- Internal batch references, audit IDs and unnecessary evidence hyperlinks are removed from the Word report.
+- Meaningful technical details from the previous findings are retained.
+- GitHub Actions discoveries are incorporated.
+- All embedded images contain visible, meaningful graphical content.
+- Recommendations and outstanding clarifications are consolidated.
+- The report is readable and approximately 15–20 pages after actual Word pagination.
+- No technical facts, statistics, source references or architecture relationships are invented.
+
+Compare the revised report against the original requirements and previous verified findings to ensure that simplification has not removed important information.
+
+Report each requirement as Completed, Partially Completed or Manual Review Required.
+
+Do not report a successful visual, pagination or navigation check unless it was actually performed.
+
+Do not consider a valid DOCX ZIP/XML package sufficient proof of document quality.
+
+If a requirement cannot be completed with available tools, clearly explain the limitation instead of silently ignoring it.
+
+Stop after completing the medium report and wait for my approval.
+
+************************
+The Version 1.3 medium discovery report is approved as the presentation standard.
+
+Apply all approved structure, writing, formatting, TOC, diagram and evidence-presentation requirements to the short and comprehensive reports.
+
+- Short report: approximately 6–7 pages.
+- Comprehensive report: 30 or more pages, with detailed application-specific and technical findings.
+
+Both reports must answer all original Jira questions and include relevant additional discoveries.
+
+Use natural technical explanations without repetitive audit subtitles, internal batch references, unnecessary evidence hyperlinks or repeated validation statements.
+
+Maintain consistent facts across all three versions while adjusting the depth of explanation.
+
+Ensure clickable hierarchical tables of contents, accurate page numbers, dotted leaders, readable tables and visible graphical diagrams.
+
+Follow every mandatory acceptance criterion from the medium report instructions.
+
+Generate actual DOCX and Markdown files in final-professional-v1.3.
+
+Preserve previous versions and supporting evidence. Do not repeat repository analysis or install software.
+***************
